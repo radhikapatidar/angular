@@ -1,0 +1,19 @@
+{
+    "users":[
+        {
+            "id":1,
+            "name":"John Doe",
+            "email":"john@gmail.com"
+        },
+        {
+            "id":2,
+            "name":"ron Doe",
+            "email":"ron@gmail.com"
+        },
+        {
+            "id":3,
+            "name":"Smith Doe",
+            "email":"smith@gmail.com"
+        }
+    ]
+}

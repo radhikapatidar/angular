@@ -1,0 +1,43 @@
+<div class="m-3">
+    <!--Sharing data accross multiple component-->
+    <ul>
+        <li>
+             {{dummyData.id}}
+        </li>
+        <li>
+              {{dummyData.name}}
+        </li>
+        <li>
+               {{dummyData.username}}
+
+        </li>
+        <li>
+             {{dummyData.email}}
+        </li>
+   
+    </ul>
+
+    <!--Sharing bussiness logic across multiple component-->
+    @if(isEiligible){
+        <h4 class="text-success">You are eligible for primum subscription</h4>
+    }@else{
+        <h4 class="text-danger">You are not eligible for primum subscription</h4>
+    }
+
+    <!--Interaction with api-->
+    <ul *ngFor ="let post of apiData">
+        <li>
+            {{post.id}}
+        </li>
+        <li>
+            {{post.title}}
+        </li>
+        <li>
+            {{post.body}}
+        </li>
+        <li>
+            {{post.userId}}
+        </li>
+
+    </ul>
+</div>

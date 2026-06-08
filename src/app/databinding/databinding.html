@@ -1,0 +1,36 @@
+<div align="center">
+ <h4>Data Binding</h4>
+ <p> {{dummyData.name}}</p>
+   @if(isEiligible){
+        <h4 class="text-success">You are eligible for primum subscription</h4>
+    }@else{
+        <h4 class="text-danger">You are not eligible for primum subscription</h4>
+    }
+ <div>
+    <p>Interpolation</p>
+    <p><b>{{topic}}</b> from {{name}}</p> 
+ </div>
+ <div>
+    <p>Property Binding</p>
+    <input type="text" [value]="name"> 
+    <img [src]="image" alt="Image">
+ </div>
+  <div>
+    <p>Event Binding</p>
+    <button (click)="onsave()">alert</button>
+ </div>
+ <div>
+    <p>Event Binding</p>
+    <select (change)="onchange()">
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+    </select>
+    <div>
+    <p>Two way data Binding</p>
+    <input type="text" [(ngModel)]="random">
+    <p>{{random}}</p>
+ </div>
+ 
+
+</div>

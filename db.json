@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doekkkkkkkkkk",
+      "username": "John Doekkkkkkkkkkk",
+      "email": "john@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Jane Doe",
+      "username": "Jane Doe",
+      "email": "jane@gmail.com"
+    },
+    {
+      "name": "yooo",
+      "username": "yoo",
+      "email": "yooo@gmail.com",
+      "id": 4
+    },
+    {
+      "name": "radhika",
+      "username": "raffhk",
+      "email": "xsbnm,śx",
+      "id": 5
+    }
+  ]
+}

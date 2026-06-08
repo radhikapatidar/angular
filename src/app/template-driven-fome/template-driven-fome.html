@@ -1,0 +1,37 @@
+<div class="container">
+    <h2 class="text-center">User Information</h2>
+    <form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+      <pre>Value : {{userForm.value | json}}</pre>
+      <pre>Valid : {{userForm.valid}}</pre>
+      <pre>InValid : {{userForm.invalid}}</pre>
+      <pre>touched: {{userForm.touched}}</pre>
+      <pre>untouched: {{userForm.untouched}}</pre>
+      <pre>submit : {{userForm.submitted}}</pre>
+        <div class="form-group">
+            <!-- {{firstName}} -->
+            <label>first Name</label>
+             <input type="text" class="form-control" name ="firstName" [(ngModel)]="userObject.firstName" placeholder="Enter your Name" minlength="5" required>
+        </div>
+          <div class="form-group">
+            <!-- {{lastName}} -->
+            <label>Last Name</label>
+             <input type="text" class="form-control" name = "lastName" [(ngModel)] = "userObject.lastName" placeholder="Enter your LastName" pattern="^[a-zA-Z]+$" maxlength="15" required>
+        </div>
+          <div class="form-group">
+            <label>Email</label>
+             <input type="text" class="form-control" name = "email" [(ngModel)] = "userObject.email" placeholder="Enter your Email" email required>
+        </div>
+        <div class="form-group">
+            <label>password</label>
+             <input type="text" class="form-control" name = "password" [(ngModel)] = "userObject.password" placeholder="Enter your password">
+        </div>
+          <div class="form-check">
+            <label>checkbox</label>
+             <input type="checkbox" class="form-check-input" name = "isChecked" [(ngModel)] = "userObject.isChecked">
+        </div>
+        <button class="btn btn-success" [disabled]="userForm.invalid">Submit</button>&nbsp;&nbsp;
+        <button class="btn btn-warning" (click) ="setValues(userForm)">SetValue</button>&nbsp;&nbsp;
+        <button class="btn btn-primary" (click) ="patchValues(userForm)">patchValue</button>&nbsp;&nbsp;
+        <button class="btn btn-primary" (click) ="resetValues(userForm)">resetValue</button>&nbsp;&nbsp;
+    </form>
+</div>

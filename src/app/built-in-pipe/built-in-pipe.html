@@ -1,0 +1,29 @@
+<p>built-in-pipe works!</p>
+<div>
+    <h1 class = "text-primay m-3">  string type file</h1>
+    <h2>Impure pipe: {{currentDate | impure}}</h2>
+    <h2>square of a number - purepipe : {{ 9| pure}}</h2>
+    <h2>Mobile NUmber: {{mobileNumber |custom}}</h2>
+    <h2>{{angularpipes}}</h2>
+    <h2> 1.uppercase: {{angularpipes | uppercase}}</h2>
+    <h2> 2.lowercase: {{angularpipes | lowercase}}</h2>
+    <h2>3.titlecase: {{angularpipes | titlecase}}</h2>
+    <h2>4.slicepipe: {{angularpipes | slice : 4:8}}</h2>
+    <h2>5.slicepipe: {{angularpipes | slice : 4}}</h2>
+    <h2>6.json: {{personData | json}}</h2>
+    <pre>6.json :: {{personData | json}}</pre>
+
+    <h1>Date pipe</h1>
+    <h2>date: {{currentDate | date}}</h2>
+
+    <h1>Async pipe</h1>
+    <ul>
+        @for(item of items |async ;track item){
+        <li>{{item}} </li>
+        }
+        
+    </ul>
+
+
+
+</div>

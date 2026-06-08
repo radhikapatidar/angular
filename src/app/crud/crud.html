@@ -1,0 +1,58 @@
+<div class = "container">
+    <h2 class="text-center m-4">
+        Angular 19 crud operation
+    </h2>
+    <table class="table table-success table-striped">
+       <thead>
+        <tr>
+            <th>
+                Id
+            </th>
+            <th>
+                Name
+            </th>
+            <th>
+                Username
+            </th>
+            <th>
+                Email
+            </th>
+            <th>
+                update
+            </th>
+            <th>
+                view
+            </th>
+            <th>
+                delete
+            </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr *ngFor ="let userData of dummyData">
+            <td>
+                {{userData.id}}
+            </td>
+            <td>
+                {{userData.name}}
+            </td>
+            <td>
+                {{userData.username}}
+            </td>
+            <td>
+                {{userData.email}}
+            </td>
+            <td>
+                <button class="btn btn-warning btn-sm m-1" (click) = "onUpdate(userData.id!)" >Update</button>
+            </td>
+            <td>
+                <button class="btn btn-secondary btn-sm m-1" (click) = "onView(userData.id!)" >View</button>
+            </td>
+            <td>
+                <button class="btn btn-danger btn-sm m-1" (click) = "onDelete(userData.id!)">Delete</button>
+            </td>
+        </tr>
+       </tbody>
+    </table>
+    <button class="btn btn-info m-2" (click) = "addNewUser()">Add new user</button>
+</div>

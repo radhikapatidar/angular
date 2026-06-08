@@ -1,0 +1,62 @@
+<div class="row text-center">
+    <div class="col-12 m-3">
+        <h3>Structural directives NgFor and If</h3>
+    </div>
+</div>
+
+<div class="row text-center">
+    <div class="col-12 m-3">
+        <select class="p-2">
+            <option [value]="emp.empId"  *ngFor="let emp of employees">
+                {{emp.empName}} - {{emp.empId}} - {{emp.empEmail}} - {{emp.empDepartment}}
+            </option>
+        </select>
+        <br>
+        <br>
+        <!-- using @for  -->
+         <select class="p-2">
+            @for(emp of employees;track emp;){
+                <option [value]="emp.empId">
+                    {{emp.empName}} - {{emp.empId}} - {{emp.empEmail}} - {{emp.empDepartment}}
+                </option>
+            }
+         </select>
+
+
+
+    </div>
+
+    <div class="row text-center">
+        <div class="col-12 m-3">
+            <table class="table table-border">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Number</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let emp of employees">
+                        <td>{{emp.empName}}</td>
+                        <td>{{emp.empId}}</td>
+                        <td>{{emp.empEmail}}</td>
+                        <td>{{emp.empDepartment}}</td>
+                    </tr>
+
+                    @for(emp of employees; track emp;){
+                        <tr>
+                            <td>{{emp.empName}}</td>
+                            <td>{{emp.empId}}</td>
+                            <td>{{emp.empEmail}}</td>
+                            <td>{{emp.empDepartment}}</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</div>

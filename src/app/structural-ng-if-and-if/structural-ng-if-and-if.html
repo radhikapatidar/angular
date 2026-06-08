@@ -1,0 +1,54 @@
+<div class="row text-center">
+    <div class="col-12" m-3>
+        <h3>Example of Structural *NgIf and if Directives</h3>
+    </div>
+</div>
+<div class="row text-center">
+    <div class="temp">
+        <input (click)="onClick()" type="checkbox"> Terms and conditions
+    </div>
+    <!-- <div class="temp" *ngIf="isChecked">
+        <button class="btn btn-success">Submit</button>
+    </div> -->
+    @if(isChecked){
+        <div>
+             <button class="btn btn-success">Submit</button>
+        </div>
+    }
+
+    <div class="temp">
+        <!-- <div class="m-3" *ngIf="isInputBox">
+            <input type="text" value="Learning structural directives">
+        </div> -->
+        @if(isInputBox){
+            <div class=""m-3>
+                 <input type="text" value="Learning structural directives">
+            </div>
+        }
+        <button class="btn btn-primary m-4" (click)="showField()">Submit</button>
+        <button class="btn btn-danger m-4" (click)="hideField()">hide</button>
+    </div>
+
+    <div class="temp">
+        <div>
+            <input type="text" class="m-1"[(ngModel)]="input1">
+            <input type="text" [(ngModel)]="input2">
+        </div>
+        <!-- <div *ngIf="input1 == input2">
+            <h2>Both the values are equal</h2>
+        </div> -->
+        @if(input1 == input2){
+            <div>
+                <h2>Both the values are equal</h2>
+            </div>
+        }
+        <!-- <div *ngIf="input1 != input2">
+            <h2>Both the value are not equal</h2>
+        </div> -->
+        @if(input1 != input2){
+            <div>
+                <h2>Both the value are not equal</h2>
+            </div>
+        }
+    </div>
+</div>    

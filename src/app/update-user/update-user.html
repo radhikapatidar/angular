@@ -1,0 +1,26 @@
+<div class="container">
+    <form class=" w-75 mt-5 mx-auto bg-info p-5" [formGroup] = "updateUserForm" (ngSubmit) ="onSubmit()">
+        <h2 class="text-center m-4">update User</h2>
+
+        <div class="form-group m-3">
+            <label class="form-label">Name :</label>
+            <input type="text" class="form-control" placeholder ="Enter the name" formControlName ="name">
+        </div>
+
+        <div class="form-group m-3">
+            <label class="form-label">username:</label>
+            <input type="text" class="form-control" placeholder ="Enter the username" formControlName ="username">
+        </div>
+
+        <div class="form-group m-3">
+            <label class="form-label">email:</label>
+            <input type="text" class="form-control" placeholder ="Enter the email" formControlName ="email">
+        </div>
+
+        <div class="text-center m3">
+            <button class="btn btn-success m-2">updateUser</button>
+            <button class="btn btn-danger m-2"(click) = "onCancel()">Cancel</button>
+        </div>
+
+    </form>
+</div>
